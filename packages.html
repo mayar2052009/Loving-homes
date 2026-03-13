@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="Loving Homes - فندق فاخر للكلاب يوفر إقامة آمنة ورعاية احترافية وأنشطة يومية لكلبك." />
+<meta name="keywords" content="فندق كلاب, حجز فندق للحيوانات الأليفة, dog hotel, pet boarding, 狗狗酒店, 寵物住宿" />
+<meta name="author" content="Tuqa" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dog Hotel | Packages</title>
+<link rel="stylesheet" href="s.css">
+</head>
+
+<body class="lang-en">
+
+<!-- SETTINGS BUTTON -->
+<div class="settings-btn" onclick="toggleSettings()">⚙</div>
+
+<!-- SETTINGS PANEL -->
+<div class="settings-panel" id="settingsPanel">
+<h3>
+<span class="ar">إعدادات الموقع</span>
+<span class="en">Website Settings</span>
+<span class="hk">網站設定</span>
+</h3>
+
+<button onclick="increaseFont()">
+<span class="ar">تكبير الخط</span>
+<span class="en">Increase Font</span>
+<span class="hk">放大文字</span>
+</button>
+
+<button onclick="decreaseFont()">
+<span class="ar">تصغير الخط</span>
+<span class="en">Decrease Font</span>
+<span class="hk">縮小文字</span>
+</button>
+
+<button onclick="toggleDark()">
+<span class="ar">الوضع الليلي</span>
+<span class="en">Dark Mode</span>
+<span class="hk">深色模式</span>
+</button>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+<div class="logo">
+<img src="g.png" alt="logo" class="logo-img">
+<span>Loving Homes</span>
+</div>
+
+<div class="menu">
+<a href="in.html"><span class="ar">الرئيسية</span><span class="en">Home</span><span class="hk">主頁</span></a>
+<a href="about.html"><span class="ar">من نحن</span><span class="en">About</span><span class="hk">關於我們</span></a>
+<a href="packages.html"><span class="ar">الحزم</span><span class="en">Packages</span><span class="hk">套餐</span></a>
+<a href="services.html"><span class="ar">خدماتنا</span><span class="en">Services</span><span class="hk">服務範疇</span></a>
+<a href="contact.html"><span class="ar">تواصل معنا</span><span class="en">Contact</span><span class="hk">聯絡我們</span></a>
+</div>
+
+<div class="nav-right">
+<div class="lang-switcher">
+<button onclick="changeLang('ar')">AR</button>
+<button onclick="changeLang('en')">EN</button>
+<button onclick="changeLang('hk')">HK</button>
+</div>
+
+<a href="booking.html" class="book-btn">
+<span class="ar">احجز الآن</span>
+<span class="en">Book Now</span>
+<span class="hk">立即預約</span>
+</a>
+</div>
+</nav>
+
+<!-- PACKAGES SECTION -->
+<section class="packages-section">
+<h1>
+<span class="ar">باقات الإقامة</span>
+<span class="en">Dog Stay Packages</span>
+<span class="hk">狗狗住宿套餐</span>
+</h1>
+
+<div class="packages-grid">
+<!-- Premium -->
+<div class="package-card">
+<img src="premium.png" class="package-img">
+<h2><span class="ar">الحزمة المميزة</span><span class="en">Premium Package</span><span class="hk">高級套餐</span></h2>
+<ul>
+<li><span class="ar">المشي أربع مرات يومياً</span><span class="en">Four walks daily</span><span class="hk">每日四次散步</span></li>
+<li><span class="ar">ممارسة أربعة أنشطة يومياً</span><span class="en">Four daily activities</span><span class="hk">每日四項活動</span></li>
+<li><span class="ar">مساحة عشب خاصة</span><span class="en">Private grass area</span><span class="hk">私人草地區</span></li>
+<li><span class="ar">تحديثات وصور يومية</span><span class="en">Daily photo updates</span><span class="hk">每日照片更新</span></li>
+<li><span class="ar">مكافآت حسب الاتفاق مع صاحب الحيوان</span><span class="en">Treats as agreed with owner</span><span class="hk">依照主人同意提供獎勵</span></li>
+</ul>
+<a href="booking.html" class="package-btn">
+<span class="ar">احجز الآن</span><span class="en">Book Now</span><span class="hk">立即預約</span>
+</a>
+</div>
+
+<!-- Classic -->
+<div class="package-card">
+<img src="classic.png" class="package-img">
+<h2><span class="ar">الحزمة الكلاسيكية</span><span class="en">Classic Package</span><span class="hk">經典套餐</span></h2>
+<ul>
+<li><span class="ar">المشي ثلاث مرات يومياً</span><span class="en">Three walks daily</span><span class="hk">每日三次散步</span></li>
+<li><span class="ar">ممارسة ثلاثة أنشطة يومياً</span><span class="en">Three daily activities</span><span class="hk">每日三項活動</span></li>
+<li><span class="ar">حظيرة لعب داخلية</span><span class="en">Indoor play pen</span><span class="hk">室內遊戲區</span></li>
+<li><span class="ar">منطقة للاستراحة</span><span class="en">Resting area</span><span class="hk">休息區</span></li>
+<li><span class="ar">جلسة حلاقة وتنظيف</span><span class="en">Grooming session</span><span class="hk">美容清潔服務</span></li>
+</ul>
+<a href="booking.html" class="package-btn">
+<span class="ar">احجز الآن</span><span class="en">Book Now</span><span class="hk">立即預約</span>
+</a>
+</div>
+
+<!-- Daily -->
+<div class="package-card">
+<img src="daily.png" class="package-img">
+<h2><span class="ar">الحزمة اليومية</span><span class="en">Daily Package</span><span class="hk">每日套餐</span></h2>
+<ul>
+<li><span class="ar">المشي مرتين يومياً</span><span class="en">Two walks daily</span><span class="hk">每日兩次散步</span></li>
+<li><span class="ar">منطقة لعب خارجية</span><span class="en">Outdoor play area</span><span class="hk">戶外遊戲區</span></li>
+<li><span class="ar">مسار الرشاقة</span><span class="en">Agility track</span><span class="hk">敏捷訓練場</span></li>
+<li><span class="ar">حفر حفرة في الرمل</span><span class="en">Sand digging pit</span><span class="hk">沙坑挖掘區</span></li>
+</ul>
+<a href="booking.html" class="package-btn">
+<span class="ar">احجز الآن</span><span class="en">Book Now</span><span class="hk">立即預約</span>
+</a>
+</div>
+
+<!-- Custom -->
+<div class="package-card">
+<img src="custom.png" class="package-img">
+<h2><span class="ar">الحزمة المخصصة</span><span class="en">Custom Package</span><span class="hk">客製化套餐</span></h2>
+<p>
+<span class="ar">تتوفر هذه الحزم للإقامات الطويلة أو للكلاب ذات المتطلبات الإضافية. يجب على العملاء الاتصال بالشركة لترتيب الحزم المخصصة.</span>
+<span class="en">These packages are available for long stays or dogs with special requirements. Clients must contact the company to arrange custom packages.</span>
+<span class="hk">此套餐適用於長期住宿或有特殊需求的狗。客戶需聯絡公司安排客製化服務。</span>
+</p>
+<a href="booking.html" class="package-btn">
+<span class="ar">احجز الآن</span><span class="en">Book Now</span><span class="hk">立即預約</span>
+</a>
+</div>
+
+</div>
+</section>
+
+<footer class="site-footer">
+<div class="footer-content">
+<h3><span class="ar">فندق Loving Homes</span><span class="en">Loving Homes Hotel</span><span class="hk">Loving Homes 酒店</span></h3>
+<p>
+<span class="ar">نحن نوفر إقامة آمنة ومريحة للكلاب مع رعاية احترافية وأنشطة يومية لضمان سعادة حيوانك الأليف.</span>
+<span class="en">We provide a safe and comfortable stay for dogs with professional care and daily activities to ensure your pet's happiness.</span>
+<span class="hk">我們為狗狗提供安全舒適的住宿，並提供專業照護與每日活動，確保您的寵物快樂。</span>
+</p>
+<p class="copyright">
+<span class="ar">© 2026 Loving Homes. جميع الحقوق محفوظة.</span>
+<span class="en">© 2026 Loving Homes. All rights reserved.</span>
+<span class="hk">© 2026 Loving Homes. 版權所有。</span>
+</p>
+</div>
+</footer>
+
+<script src="j.js"></script>
+
+</body>
+</html>
